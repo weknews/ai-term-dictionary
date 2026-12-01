@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-02",
+ "headline": "OpenAI가 AWS와 협력을 넓혀 사이버 보안용 모델을 Amazon Bedrock에서 제공한다.",
+ "items": [
+  {
+   "id": "lab574d7386",
+   "role": "launch",
+   "kind": "제품",
+   "title": "OpenAI 사이버 보안 모델, 아마존 Bedrock에서 제공",
+   "summary": "OpenAI가 아마존의 클라우드 서비스 Amazon Bedrock에서 사이버 보안용 모델을 내놓았다. 자격이 되는 AWS 고객은 GPT-6 Cyber를 Daybreak Red로, GPT-6 Sol과 GPT-6 Luna를 Daybreak Blue로 쓸 수 있다. 쓰는 목적은 애플리케이션의 뚫릴 수 있는 약점을 찾고 방어를 시험하는 것이다. GPT-6.2 Cyber는 곧 Bedrock에 들어오며, 사이버 작업 성능이 더 강하고 토큰(AI가 글을 읽는 단위)을 더 효율적으로 쓴다고 OpenAI가 밝혔다.",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "openai.com",
+   "terms": []
+  },
+  {
+   "id": "lab8ce253a3",
+   "role": "pick",
+   "kind": "방법론",
+   "title": "Ai2, 검색을 미리 모아 둔 문서로 대신해 리서치 에이전트를 학습시켰다",
+   "summary": "Ai2가 DR Tulu 2(자료를 검색하고 읽어서 답을 쓰는 딥리서치 에이전트)를 공개했다. 학습할 때 실제 웹 검색 대신, 미리 모아 둔 웹 페이지를 내 컴퓨터에서 검색하게 하는 DR-Anything 방식을 썼다. 실험에서 검색 비용은 실제 웹에서 4,548달러, 이 방식에서 17.52달러였다.",
+   "check": "원문에 질문 하나가 만들어지는 과정이 실제 예로 나와 있다. 검색 35번, 읽은 문서 17쪽에서 출발해 질문과 채점 항목 20개가 나온다.",
+   "terms": [
+    "에이전트",
+    "RL 환경"
+   ],
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "huggingface.co"
+  },
+  {
+   "id": "lab9481c9ba",
+   "role": "pick",
+   "kind": "방법론",
+   "title": "IBM, 모델은 그대로 두고 에이전트의 설정만 바꿔 성적을 올렸다",
+   "summary": "IBM 리서치가 자사의 오픈소스 에이전트 CUGA를 모델 교체 없이 고쳤다. 도구를 고르는 방식, 단계를 밟는 방식, 최종 답을 내는 방식을 설정으로 바꿨다. 여러 단계를 거치는 과제의 성공률이 19%에서 52.8%로 올랐다(회사 시험 기준).",
+   "check": "처음에 실패한 실제 과제가 나와 있다. 첫 단계에서 얻은 결과를 다음 단계에 잘못 넘겨 실패한 사례다. 가장 어려운 과제 유형은 점수가 낮아 아직 풀리지 않았다고 밝힌 부분도 있다.",
+   "terms": [
+    "하네스 엔지니어링",
+    "에이전트"
+   ],
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "source": "huggingface.co"
+  },
+  {
+   "id": "lab39c5aa0c",
+   "role": "pick",
+   "kind": "방법론",
+   "title": "NVIDIA, AI가 왜 틀렸는지 원인별로 가려내는 도구 AutoFA 공개",
+   "summary": "NVIDIA가 오픈소스 도구 AutoFA를 공개했다. 평가 점수는 얼마나 틀렸는지만 알려 주고 왜 틀렸는지는 알려 주지 않는다는 문제의식에서 출발했다. 틀린 사례를 모아 반복되는 실패 유형을 찾아낸다.",
+   "check": "실패 유형 두 가지가 모델이 남긴 추론 기록과 함께 나와 있다. 하나는 차트에 정답이 없는데도 '보통 답이 있다'고 보고 답을 고른 경우다. 유형마다 어떤 개선이 맞는지도 적혀 있다.",
+   "terms": [
+    "평가",
+    "벤치마크"
+   ],
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "huggingface.co"
+  },
+  {
+   "id": "lab7d9b2122",
+   "role": "pick",
+   "kind": "제품",
+   "title": "IBM, 문서를 구조째 변환하는 소형 모델 Granite Docling V2 공개",
+   "summary": "IBM의 Docling 팀이 Granite Docling V2(문서 한 페이지를 읽어 구조가 있는 문서로 바꿔 주는 작은 모델) 두 가지를 내놓았다. 큰 모델은 가장 정확하고, 작은 모델은 정확도가 가까우면서 더 빠르다고 회사가 밝혔다. 두 모델 모두 Apache 2.0 라이선스로 공개됐다.",
+   "check": "제목, 문단, 표, 수식, 그림이 종류와 위치와 읽는 순서를 유지한 채 바뀐다고 나와 있다. 표나 수식만 따로 뽑아 달라고 요청할 수 있다는 설명도 있다.",
+   "terms": [
+    "도큐먼트 AI",
+    "SLM / 소형 모델"
+   ],
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "huggingface.co"
+  }
+ ],
+ "lens": [
+  {
+   "id": "lab574d7386",
+   "angle": "돈",
+   "title": "OpenAI가 AWS 고객에게 보안 모델 크레딧을 준다",
+   "what": "OpenAI가 필수 서비스 산업의 자격이 되는 AWS 고객에게 최대 2천5백만 달러의 AWS 크레딧을 낸다. 고객 한 곳당 5만 달러이고, Bedrock의 Daybreak 모델에 쓸 수 있으며 2027년 3월 31일에 끝난다.",
+   "who": "크레딧은 OpenAI가 부담하고, 쓰는 곳은 Bedrock의 해당 모델이다. 원문은 대상을 필수 서비스 산업의 자격이 되는 고객으로 한정했다.",
+   "question": "우리가 쓰는 AI 모델이 큰 클라우드 사업자를 통해 팔리기 시작하면, 우리 팀의 구매 경로와 비용 계산은 달라지는가?",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "openai.com"
+  },
+  {
+   "id": "lab8ce253a3",
+   "angle": "만든 방식",
+   "title": "외부 검색 서비스 대신 미리 모은 자료로 학습했다",
+   "what": "Ai2는 에이전트를 학습시킬 때 상용 웹 검색 서비스 대신, 미리 모아 둔 문서를 자체 환경에서 검색하게 했다. 실험에서 검색 비용은 4,548달러에서 17.52달러로 줄었다.",
+   "who": "원문에 따르면 이 방식은 외부 검색 서비스의 요금, 호출 제한, 장애에 기대지 않게 해 준다. 학습 환경을 연구자가 전부 직접 다룰 수 있다는 점도 원문이 든 이유다.",
+   "question": "우리 일에서 매번 바깥 서비스에 돈을 내며 반복하는 단계 중, 미리 모아 둔 자료로 바꿔도 되는 것이 있는가?",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "huggingface.co"
+  }
+ ],
+ "term_of_day": {
+  "term": "하네스 엔지니어링",
+  "context": "IBM의 CUGA 소식에서 나왔다. 모델은 그대로 두고 에이전트가 도구를 고르고 답을 내는 틀만 설정으로 바꿨더니 여러 단계 과제의 성공률이 올랐다고 한다."
+ },
+ "new_terms": [
+  {
+   "term": "딥리서치 에이전트",
+   "note": "Ai2 DR Tulu 2 소식에서 쓰였다. 검색, 읽기, 정리를 여러 차례 반복해 질문에 답하는 에이전트를 뜻한다."
+  },
+  {
+   "term": "포워드 디플로이드 엔지니어(FDE)",
+   "note": "OpenAI·AWS 소식에서 쓰였다. 고객사의 환경 안에서 고객과 함께 일하며 AI를 실제 업무에 넣는 엔지니어를 뜻한다."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "lab64c64f6e",
+   "reason": "수집된 원문이 깨진 글자뿐이라 읽을 수 있는 내용이 없어 근거 없이 쓸 수 없다."
+  }
+ ]
+}
