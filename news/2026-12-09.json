@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-09",
+ "headline": "Anthropic이 Claude로 널리 쓰이는 암호 방식의 취약점을 연구하는 것을 금지했다.",
+ "items": [
+  {
+   "id": "lab0c74f7b7",
+   "role": "pick",
+   "kind": "정책",
+   "title": "Anthropic, 널리 쓰이는 암호의 취약점 연구에 Claude 사용 금지",
+   "summary": "Anthropic이 Claude로 널리 쓰이는 암호 방식의 취약점을 찾는 연구를 금지했다. 새 안전장치는 Mythos 5.2, Opus 5.5, Fable 5.2에 적용되며 모든 사용자가 대상이다. 검증된 보안 전문가에게 넓은 접근을 허용하는 프로그램 참여자도 예외가 아니다. 뉴욕타임스는 Anthropic과 OpenAI가 타원곡선 암호(널리 쓰이는 공개키 암호의 한 형태)에서 취약점을 확인했다고 보도했다.",
+   "check": "막는 범위와 막지 않는 범위가 나와 있다. 암호와 겹치는 일부 수학 연구처럼 위반이 아닌 작업도 막힐 수 있다고 회사가 밝힌 부분도 나와 있다.",
+   "terms": [
+    "가드레일"
+   ],
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "gn38624",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "OpenRouter가 처리한 3,130조 토큰으로 본 2026년 AI 사용",
+   "summary": "OpenRouter(여러 AI 모델을 한 창구로 쓰게 해 주는 서비스)가 지난 1년 사용량을 분석했다. 처리량은 3,130조 토큰(AI가 읽고 쓰는 글자 단위)으로 전년 대비 약 25배, 지출은 약 9배 늘었다. 11월에 에이전트(스스로 여러 단계를 처리하는 AI)형 키는 요청의 21%였지만 토큰의 79%, 지출의 54%를 차지했다. 이 서비스의 사용량이 전체 AI 시장을 대표하지는 않는다고 원문은 밝힌다.",
+   "check": "에이전트형 사용과 사람형 사용을 비교한 부분이 나와 있다. 성능 점수 순위와 실제 사용량이 어긋난 사례도 나와 있다.",
+   "terms": [
+    "오픈 웨이트",
+    "프롬프트 캐싱"
+   ],
+   "url": "https://news.hada.io/topic?id=38624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "news.hada.io"
+  },
+  {
+   "id": "lab32a73805",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "OpenAI, 보안 연구자와 함께 .NET 취약점의 영향 범위를 가린 과정 공개",
+   "summary": "Searchlight Cyber의 연구원이 Codex와 Daybreak 모델로 윈도우용 .NET에서 심각한 취약점을 찾았다. OpenAI는 이 연구진과 함께 영향 범위를 확인하고 Microsoft와 미국 사이버 보안 기관에 알렸다. 테스트한 Exchange Server에서는 로그인 없이 코드를 실행할 수 있었다. SharePoint Server에서는 사이트 내용을 추가·편집할 권한이 있는 계정이 필요했다.",
+   "check": "같은 소프트웨어를 쓰는 두 제품에서 위험이 달랐고, 그 차이가 보안팀의 우선순위를 바꾼다는 설명이 나와 있다. 패치가 나오기 전에 임시 보호책을 설계하고 시험한 방식도 나와 있다.",
+   "terms": [
+    "코딩 에이전트"
+   ],
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "openai.com"
+  },
+  {
+   "id": "labcc87b25e",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "Perplexity, 개발 전 과정에 Codex를 쓴다",
+   "summary": "OpenAI가 올린 고객 사례다. Perplexity(AI 검색 서비스)의 엔지니어링 팀은 코드와 테스트 작성, 코드 검토, 보안 검토에 Codex(OpenAI의 코딩 에이전트)를 쓴다고 한다. Perplexity의 엔지니어링 부사장 Nate Kupp은 개발 전 과정에서 점점 더 많은 부분을 코딩 에이전트에 넘길 수 있다고 말했다.",
+   "check": "엔지니어가 휴대폰이나 Slack에서 작업을 시키면 Codex가 결과물을 만들어 내는 방식이 나와 있다. 여러 시스템을 함께 봐야 보이는 보안 문제를 어떻게 찾는지도 나와 있다.",
+   "terms": [
+    "코딩 에이전트"
+   ],
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "openai.com"
+  },
+  {
+   "id": "labbdf6e446",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "농구 코치 두 명이 Claude Code로 AI 보조 코치를 만들었다",
+   "summary": "Bill Dettering과 Mike Murphy는 농구 영상·통계·AI 플랫폼 Hoopsalytics를 만든 코치들이다. 이들은 Claude Code(코딩용 AI 도구)의 도움으로 기존 제품에 AI 보조 코치를 붙였다. 경기 기록표가 경기 요약, 상대 분석 보고서, 선수 조합 추천, 슈팅 평가로 바뀐다. 코칭 전문성을 프롬프트(AI에게 주는 지시문)에 담았다고 한다.",
+   "check": "에피소드 소개에 AI가 거꾸로 읽은 농구 통계 이야기와 슈팅 보고서에 코치 본인의 말을 쓰는 이유가 나와 있다. 모델을 OpenRouter로 골라 시험하는 방법도 나와 있다.",
+   "terms": [
+    "프롬프트 엔지니어링"
+   ],
+   "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+   "source": "lennysnewsletter.com"
+  },
+  {
+   "id": "gn38617",
+   "role": "launch",
+   "kind": "모델",
+   "title": "Google, 이미지를 레이어로 나눠 편집하는 Nano Banana 3 공개",
+   "summary": "Google이 이미지 생성·편집 모델 Nano Banana 3를 공개했다. 한 장의 이미지를 배경, 객체, 텍스트 레이어로 나누고 선택한 객체만 편집할 수 있다고 회사가 밝혔다. 일반 사용자는 Gemini 앱, Google Search, Gemini Notebook에서 쓸 수 있고, 개발자는 Gemini API 유료 등급으로 쓸 수 있다.",
+   "url": "https://news.hada.io/topic?id=38617&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "news.hada.io",
+   "terms": []
+  },
+  {
+   "id": "gn38623",
+   "role": "launch",
+   "kind": "제품",
+   "title": "GitHub, 매번 알맞은 AI 모델을 골라 주는 Copilot Fusion 출시",
+   "summary": "GitHub의 Copilot Fusion은 코딩 작업마다 어떤 AI 모델을 쓸지 정해 주는 도구다. 사용자는 Standard, High, Max 중 작업 강도를 고른다. 회사 발표 기준으로 독립 평가에서 Fusion Max가 17개 코딩 에이전트 중 1위였고, 작업당 비용은 Claude Opus 5.5를 최고 설정으로 쓰는 Claude Code보다 67% 낮았다. 모든 Copilot 요금제에서 정식 제공한다.",
+   "url": "https://news.hada.io/topic?id=38623&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "news.hada.io",
+   "terms": []
+  }
+ ],
+ "lens": [
+  {
+   "id": "labfe45116b",
+   "angle": "돈",
+   "title": "Canva, AI 비용 문제 뒤에 자체 모델 기반 어시스턴트를 내놨다",
+   "what": "Canva가 AI 어시스턴트 Cora를 내놨다. 4월 개편 뒤 AI 비용이 크게 늘어 일부 AI 기능 출시를 멈췄던 회사다.",
+   "who": "Canva는 자체 이미지 생성·편집 모델로 Cora를 돌려 비용을 90% 줄인다고 밝혔다(회사 발표). 같은 기사에 Gemini, ChatGPT, Claude 같은 범용 챗봇도 포스터와 발표 자료를 만든다고 나온다.",
+   "question": "우리 제품의 AI 기능이 많이 쓰일수록 비용이 함께 늘어난다면, 어떤 기능부터 값을 따져 봐야 할까?",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "labca039f23",
+   "angle": "만든 방식",
+   "title": "Concept, AI 에이전트를 신입 직원처럼 온보딩한다",
+   "what": "Concept이 시드 투자(초기 투자)로 1천 8백만 달러를 유치했다. 이 회사의 AI 에이전트 Operator는 설정 후 바로 쓰는 방식이 아니라, 임무·직무 기술서·도구와 접근 권한을 주는 온보딩을 거친다.",
+   "who": "투자는 Andreessen Horowitz가 이끌었고, Operator는 로봇 데이터 회사 Mecka 등 초기 스타트업에 쓰이고 있다. CEO TK Kong은 회사의 임무와 역할을 이해하지 못하는 점이 지금 기업용 에이전트의 빠진 고리라고 말했다.",
+   "question": "새 직원에게 하듯 임무와 첫 주 목표를 적어 준다면, 우리 일 중 어떤 부분을 AI에게 맡겨 볼 수 있을까?",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "source": "techcrunch.com"
+  }
+ ],
+ "term_of_day": {
+  "term": "가드레일",
+  "context": "Anthropic이 Claude 모델 세 종에 암호 취약점 연구를 막는 새 안전장치를 넣었다는 소식에서 나왔다."
+ },
+ "new_terms": [],
+ "dropped": [
+  {
+   "id": "lab7f54199f",
+   "reason": "검색용 임베딩 모델의 학습 방식이 중심이라 비개발자에게 설명하기 어렵다"
+  },
+  {
+   "id": "lab0b5b3ee9",
+   "reason": "렌즈 후보 중 Canva와 Concept을 골라 제외했다"
+  },
+  {
+   "id": "50805448",
+   "reason": "원문 수집 실패(인증서 오류)로 내용을 확인할 수 없다"
+  }
+ ]
+}
