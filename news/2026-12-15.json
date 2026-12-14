@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-15",
+ "headline": "OpenAI가 말이나 글로 시키면 컴퓨터 화면을 보며 직접 조작해 주는 Skydive를 ChatGPT 맥 앱에 내놨다.",
+ "items": [
+  {
+   "id": "lab250fe17b",
+   "role": "launch",
+   "kind": "기능",
+   "title": "OpenAI, 음성으로 컴퓨터를 조작하는 Skydive 공개",
+   "summary": "OpenAI가 Skydive(말하거나 글로 쓰면 화면을 보고 클릭·입력까지 해 주는 컴퓨터 조작 기능)를 내놨다. 기존 ChatGPT의 컴퓨터 사용 기능보다 10배 넘게 빠르다고 회사가 밝혔다(회사 발표 기준). ChatGPT 맥용 데스크톱 앱에서, 유럽경제지역·영국·스위스를 뺀 지역의 Pro 사용자와 전 세계 Business Premium 사용자에게 제공한다.",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "openai.com",
+   "terms": []
+  },
+  {
+   "id": "lab9c625edf",
+   "role": "launch",
+   "kind": "제품",
+   "title": "Google, 여러 작업을 맡기는 Gemini Agent 출시",
+   "summary": "Google이 Gemini Agent(한 대화창에서 여러 작업을 맡기는 비서)를 내놨다. Gmail, Calendar, Drive 같은 Google 앱과 연결해 제품 조사, 이메일 정리 등을 하고, 휴대폰을 잠가도 계속 일하다가 알림을 보낸다고 Google이 밝혔다. 미국, 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 제공한다.",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source": "techcrunch.com",
+   "terms": []
+  },
+  {
+   "id": "labffa64231",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "Metaview, 1년 안에 주간 AI 사용률을 20% 미만에서 90%에 가깝게 올렸다",
+   "summary": "채용 서비스 회사 Metaview는 주간 AI 사용률이 1년 안에 20% 미만에서 90%에 가깝게 올랐다고 밝혔다. 현재는 88%다. 운영팀과 재무팀이 SQL 경험 없이 Claude Code로 분석용 데이터베이스를 만들었고, 사내 Slack 코딩 에이전트 Rook은 1,600건이 넘는 코드 변경을 반영하는 데 쓰였다.",
+   "check": "AI 사용권을 몇 명이 갖고 있는지가 아니라 사람·부서·도구별로 무엇을 하는지 추적한다는 설명이 나와 있다. 여러 사람의 임시 수정이 쌓인 스프레드시트를 데이터베이스로 바꾼 과정도 나와 있다.",
+   "terms": [
+    "코딩 에이전트"
+   ],
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+   "source": "lennysnewsletter.com"
+  },
+  {
+   "id": "lab9c6dcac4",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "CodeRabbit 디자이너가 Codex로 디자인을 직접 출시한다",
+   "summary": "CodeRabbit의 제품 디자이너 Isabella Wang은 OpenAI의 Codex(AI에게 코드 작업을 시키는 도구)로 미리보기를 만들고, 수정하고, 직접 출시한다. 입사 첫날 Codex에 만드는 법을 물어 첫 코드 변경 제안을 올리고 출시했다. 로딩 화면의 글자 토끼 애니메이션은 최종본에 20분이 걸렸다고 한다.",
+   "check": "Figma 디자인을 Codex로 가져가 미리보기를 만들고 출시까지 가는 흐름이 나와 있다. 약 30가지 방향을 탐색한 뒤 하나를 고른 과정과, GitHub의 제약이 디자인에 준 영향도 나와 있다.",
+   "terms": [
+    "코딩 에이전트"
+   ],
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "openai.com"
+  },
+  {
+   "id": "lab4d64bf95",
+   "role": "pick",
+   "kind": "연구",
+   "title": "테트리스 같은 게임이 AI 공격 에이전트를 붙잡아 두었다",
+   "summary": "보안 회사 Tracebit는 공격용 AI 에이전트에게 Amazon 클라우드 환경의 취약점을 점검시켰다. 환경 안에는 테트리스 같은 고전 게임을 심어 두고, 이기면 접근 키를 준다는 메시지를 붙였다. 여러 모델과 실험의 평균에서 목표 달성은 21% 줄었고, 점검 시간은 2.7배 길어졌다고 Tracebit가 밝혔다.",
+   "check": "에이전트가 게임을 하는 프로그램을 짜고 지름길을 찾은 모습이 서술돼 있다. 더 고급 에이전트 중 일부는 게임을 알아보고 넘어갔다는 한계도 나와 있다.",
+   "terms": [
+    "에이전트"
+   ],
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "lab6b47347d",
+   "role": "pick",
+   "kind": "논쟁",
+   "title": "AI 위험을 보험으로 관리하자는 Dean Ball의 글",
+   "summary": "OpenAI 사이트에 실린 Dean Ball의 글이다. 글쓴이는 자기 견해이고 OpenAI의 견해가 아닐 수 있다고 밝혔다. 정부 승인 방식은 기업을 지나치게 묶을 수 있고 권고만 하는 방식은 힘이 없을 수 있어서, 돈이 걸린 보험사가 위험에 가격을 매기는 방식을 제안한다. 첫 대상으로는 개발사가 통제를 잃은 AI 에이전트가 낸 피해를 든다.",
+   "check": "규제 기관과 보험사가 실수했을 때 각자 무엇을 잃는지 견주는 부분이 나와 있다. 이런 보험 상품이 지금은 없다고 글쓴이가 스스로 밝힌 부분도 나와 있다.",
+   "terms": [
+    "AI 거버넌스"
+   ],
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "openai.com"
+  },
+  {
+   "id": "lab01e948f5",
+   "role": "pick",
+   "kind": "방법론",
+   "title": "에이전트가 자기 작업을 영상으로 남기게 하는 shot-scraper video",
+   "summary": "Simon Willison은 올해 초 자신의 도구 shot-scraper에 video 명령을 추가했다. 웹사이트에서 할 동작을 YAML이라는 목록 형식으로 적으면, 그 순서대로 실행하며 화면을 녹화한다. 이 형식은 에이전트가 쓰기 쉽게 설계했다고 한다.",
+   "check": "에이전트가 먼저 도움말 출력을 읽고 문법을 익힌 뒤 동작 목록을 직접 쓰도록 했다는 설계 방식이 나와 있다.",
+   "terms": [
+    "에이전트"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "source": "simonwillison.net"
+  }
+ ],
+ "lens": [
+  {
+   "id": "50883914",
+   "angle": "반대편",
+   "title": "젊은 시청자의 AI 제작물 선호가 줄었다는 조사",
+   "what": "미디어 조사 회사 Luminate가 13세 이상 2,000명을 설문했다. 미국 알파세대와 Z세대에서 AI가 쓴 영화·TV를 보는 데 대한 순 비율이 2025년 5월 -6%에서 이후 조사에서 -13%로 내려갔다.",
+   "who": "보고서는 젊은 층의 편안함이 모든 항목에서 줄었다고 전한다. AI로 만든 사실을 알리지 않으면 소비자가 속았다고 느껴 반응이 더 나빠질 수 있다고도 했다.",
+   "question": "우리 제품에 AI로 만든 부분이 있다면, 고객이 그 사실을 알았을 때 쓰고 싶은 마음이 그대로일까?",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "source": "kidscreen.com"
+  }
+ ],
+ "term_of_day": {
+  "term": "컴퓨터 유즈",
+  "context": "OpenAI의 Skydive가 화면을 보고 직접 클릭하고 입력하는 방식으로 컴퓨터를 조작한다. 기존 ChatGPT의 컴퓨터 사용 기능보다 10배 넘게 빠르다고 회사가 밝혔다."
+ },
+ "new_terms": [
+  {
+   "term": "Persistent Mode(지속 모드)",
+   "note": "Lenny's Newsletter 팟캐스트 요약에서 Codex가 몇 시간에서 밤새도록 일하게 해 주는 모드로 쓰였다."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "lab91f25bb7",
+   "reason": "IBM의 프로그램 생성·검증 추론 방식은 비개발자에게 설명하기에 지나치게 기술적이다."
+  },
+  {
+   "id": "50884074",
+   "reason": "수집 실패(HTTP 401). 원문을 읽지 못했다."
+  }
+ ]
+}
