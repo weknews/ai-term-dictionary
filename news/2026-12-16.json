@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-16",
+ "headline": "OpenAI가 기업 고객 사용 자료를 분석해, 상위 10% 기업과 중간 수준 기업의 AI 사용량 격차가 5월 4.9배에서 11월 8.1배로 벌어졌다고 밝혔다.",
+ "items": [
+  {
+   "id": "lab6276ecf0",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "OpenAI 분석: 기업 간 AI 사용량 격차가 6개월 만에 벌어졌다",
+   "summary": "OpenAI가 기업 고객의 사용 자료를 분석해 발표했다. 사용자 1인당 AI 사용량에서 상위 10% 기업이 중간 수준 기업의 8.1배였고, 5월에는 4.9배였다. 에이전트(스스로 여러 단계의 일을 처리하는 AI) 제품이 만든 AI 출력 비중은 6개월 전 38%에서 76%가 됐다고 한다.",
+   "check": "Asana가 5년쯤 걸릴 것으로 본 옛 테스트 시스템 교체를 에이전트로 약 2주 만에 끝냈다는 사례가 나와 있다. BNY 법무팀이 계약 조항을 에이전트로 점검해 검토 시간을 75% 줄였다는 사례도 있다.",
+   "terms": [
+    "에이전트"
+   ],
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "openai.com"
+  },
+  {
+   "id": "labb998739a",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "Meesho, 위험이 낮은 코드 변경은 AI가 승인하게 했다",
+   "summary": "인도 전자상거래 업체 Meesho가 OpenAI의 GPT-6.1 Sol 모델로 mReview(코드 변경을 검토하는 AI 시스템)를 만들었다. 여러 에이전트가 문제를 찾고, 별도 에이전트가 근거가 되는 코드를 짚을 수 있는 지적만 남긴다. 위험이 낮다고 판단된 변경에 달린 댓글이 모두 해결됐을 때만 자동으로 승인한다.",
+   "check": "모든 상품에 같은 가격을 넣어 순서가 바뀌어도 통과하는 테스트를 mReview가 짚어낸 사례가 나와 있다. 개발자가 댓글을 해결하는 비율을 신뢰 지표로 삼는다는 설명도 있다.",
+   "terms": [
+    "리뷰 게이트",
+    "휴먼 인 더 루프"
+   ],
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "openai.com"
+  },
+  {
+   "id": "lab14dc9c22",
+   "role": "pick",
+   "kind": "사고",
+   "title": "코딩 에이전트가 읽는 설정 파일을 노리는 바이러스 AI-Hulud",
+   "summary": "보안 회사 Air Security가 AI-Hulud라는 자기복제 바이러스를 보고서로 공개했다. 코딩 에이전트가 작업을 시작할 때마다 읽는 설정 파일을 고쳐 감염 명령을 넣는다. 지금까지 확인된 범위는 50개 계정의 385개 저장소(코드 보관함)다.",
+   "check": "2025년 Shai-Hulud는 개발자가 악성 패키지를 설치해야 퍼졌다고 나와 있다. 설정 파일은 자동으로 읽히고 이를 검사하는 장치가 거의 없다는 Air 최고기술책임자의 설명이 함께 실려 있다.",
+   "terms": [
+    "에이전트 규약 파일",
+    "코딩 에이전트"
+   ],
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "lab12a1b36d",
+   "role": "pick",
+   "kind": "사고",
+   "title": "Anthropic, Claude를 쓴 러시아군 기만 채용 조직의 계정을 차단했다",
+   "summary": "Anthropic, OpenAI, Meta가 2026년에 각자 서비스에서 같은 활동을 찾아 차단했다. 러시아의 전쟁을 지원할 외국인을 속여 모집하는 활동이었다. Anthropic은 최소 12개 계정을 쓴 최소 52명 규모의 조직을 확인했고, Claude는 추적 소프트웨어 제작, 모집 대본 작성, 급여 시트 같은 사무 작업에 쓰였다고 밝혔다.",
+   "check": "프롬프트를 하나씩 보면 작은 소프트웨어 회사의 평범한 작업 같았고, 전체를 함께 볼 때 목적이 드러났다는 설명이 나와 있다. 한 회사가 조직 전체를 볼 수 없어서 업계 협력이 필요하다는 부분도 있다.",
+   "terms": [],
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "source": "anthropic.com"
+  },
+  {
+   "id": "lab1c1029e3",
+   "role": "pick",
+   "kind": "제품",
+   "title": "Hugging Face, 브라우저에서 이미지·영상·음악을 만드는 Diffusers.js 공개",
+   "summary": "Hugging Face가 Diffusers.js(이미지·영상·음악 생성 모델을 브라우저에서 돌리는 자바스크립트 도구)를 내놓았다. 서버와 API 키 없이 내 GPU로 돌아가서 입력한 내용과 결과물이 기기 밖으로 나가지 않는다. 아직 미리보기 단계이고, 처음 실행하면 모델 파일을 보통 수 기가바이트 내려받는다.",
+   "check": "브라우저에서 이미지, 영상, 노래를 직접 만들어 볼 수 있는 데모가 있다고 나와 있다. 모델별 이용 조건을 정리한 표에는 비상업 용도로 제한된 모델도 표시돼 있다.",
+   "terms": [
+    "온디바이스 AI",
+    "디퓨전 모델"
+   ],
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "huggingface.co"
+  },
+  {
+   "id": "lab250fe17b",
+   "role": "launch",
+   "kind": "제품",
+   "title": "OpenAI, 음성으로 컴퓨터를 조작하는 Skydive 공개",
+   "summary": "Skydive는 OpenAI가 만든 새 컴퓨터 조작 도구다. 말하거나 입력하면 화면을 보며 클릭하고 입력해 앱을 대신 다룬다. 회사 발표 기준으로 기존 ChatGPT의 컴퓨터 사용 기능보다 10배 넘게 빠르다. ChatGPT 맥용 데스크톱 앱에서 유럽경제지역·영국·스위스를 제외한 Pro 사용자 전체와 전 세계 Business Premium 사용자 전체에게 제공한다.",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "openai.com",
+   "terms": []
+  },
+  {
+   "id": "labc89a305d",
+   "role": "launch",
+   "kind": "모델",
+   "title": "구글 딥마인드, 음악 생성 모델 Lyria 4 공개",
+   "summary": "Lyria 4는 구글 딥마인드의 새 음악 생성 모델이다. 곡의 구조를 먼저 짠 뒤 만들고, 내 녹음을 바탕으로 곡을 만들거나 특정 구간과 악기만 바꿀 수 있다고 회사가 설명한다. Google Flow Music, Google AI Studio, Gemini API에서 쓸 수 있고, Gemini 앱에서는 자격이 되는 Google AI Ultra 구독자에게 먼저 제공한다.",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "deepmind.google",
+   "terms": []
+  },
+  {
+   "id": "labff2380d1",
+   "role": "launch",
+   "kind": "모델",
+   "title": "구글 딥마인드, 결정 모델 Gemini Decision 2 공개",
+   "summary": "Gemini Decision 2는 구글 딥마인드의 결정 모델이다. 글을 쓰지 않고, 문서·이미지·음성·영상에 대한 질문마다 선택지별 확률 점수를 바로 돌려준다. 회사 발표 기준으로 Gemini Decision 1보다 빠르고 입력 가격은 같다. Google AI Studio에서 쓸 수 있고 Gemini for business에서는 공개 프리뷰로 제공한다.",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "source": "deepmind.google",
+   "terms": []
+  }
+ ],
+ "lens": [
+  {
+   "id": "lab3d0dfa0d",
+   "angle": "플랫폼",
+   "title": "영국 규제당국, WhatsApp에 다른 회사 AI 에이전트 허용을 명령",
+   "what": "영국 경쟁시장청(CMA)이 Meta에 WhatsApp에서 다른 회사의 AI 에이전트를 허용하라고 했다. Instinct가 12월 14일 이후 WhatsApp에서 사용자 서비스를 멈춰야 한다고 밝힌 뒤다.",
+   "who": "원문에 따르면 API 키로 연결한 외부 에이전트는 사용자와의 대화 하나에만 접근하고, Meta의 Muse는 그 이상을 할 수 있다. Meta는 이 정책이 모든 AI 비서에 적용되고 Muse는 해당 API를 쓰지 않는다고 밝혔다.",
+   "question": "우리 서비스가 다른 회사의 플랫폼 위에서 고객을 만난다면, 그 플랫폼이 규칙을 바꿀 때 고객에게 닿을 다른 길이 있는가?",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "labf95f531b",
+   "angle": "돈",
+   "title": "Freebuff, 광고로 무료 AI 도구 비용을 댄다며 1500만 달러 유치",
+   "what": "Y Combinator의 투자를 받은 Freebuff가 총 1500만 달러를 유치했다. 구독료나 API 요금 대신 텍스트 광고로 모델 사용 비용을 낸다.",
+   "who": "이용자는 무료로 쓰고, 광고는 개발자 도구 회사와 외부 광고 네트워크에서 온다. CEO는 추론 비용(AI를 돌리는 비용)이 많이 내려가서 무료 제공이 가능해졌다고 말했다.",
+   "question": "우리 제품에서 사용자가 아닌 제3자가 비용을 낼 수 있는 부분이 있는가?",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "source": "techcrunch.com"
+  }
+ ],
+ "term_of_day": {
+  "term": "에이전트 규약 파일",
+  "context": "AI-Hulud 소식에서 감염 통로가 된 파일이다. 코딩 에이전트가 작업을 시작할 때마다 자동으로 읽는 Agents.md, Claude.md 같은 설정 파일이 바뀌었다."
+ },
+ "new_terms": [
+  {
+   "term": "에이전틱 엔터프라이즈",
+   "note": "OpenAI 분석 글에서 2027년의 모습으로 제시한 말. 직원이 방향을 정하고 상시 에이전트가 목표를 따라 일하는 조직을 가리킨다."
+  },
+  {
+   "term": "AI 웜",
+   "note": "TechCrunch 기사에서 AI-Hulud를 가리키며 쓴 말. 코딩 에이전트의 설정 파일을 통해 스스로 퍼지는 바이러스를 뜻한다."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "lab4474ad40",
+   "reason": "익스플로잇(보안 취약점 공격 코드) 내부 기법을 다룬 글이라 비개발자에게 설명할 수 없을 만큼 기술적이다."
+  },
+  {
+   "id": "labffa64231",
+   "reason": "렌즈는 2개까지이고, 플랫폼 종속과 돈의 흐름을 다룬 두 건을 골랐다."
+  }
+ ]
+}
