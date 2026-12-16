@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-17",
+ "headline": "OpenAI가 말하는 도중에 Mac을 직접 조작하는 Skydive(스카이다이브)를 내놓았다.",
+ "items": [
+  {
+   "id": "lab6276ecf0",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "OpenAI 집계: 기업 간 AI 사용량 격차가 5월 4.9배에서 11월 8.1배로 벌어졌다",
+   "summary": "OpenAI가 기업 고객의 사용 자료를 집계했다. 사용량 상위 10% 기업과 중간 기업의 격차는 5월 4.9배에서 11월 8.1배가 됐다. 중간 기업도 사용량이 1년 사이 두 배 넘게 늘었다.",
+   "check": "Asana가 에이전트(사람 대신 여러 단계를 처리하는 AI) 최대 4개를 동시에 돌려 5년쯤 걸릴 것으로 본 시스템 교체를 약 2주에 끝낸 사례가 나온다. BNY 법무팀이 계약서 검토 시간을 75% 줄인 사례도 나와 있다.",
+   "terms": [
+    "에이전트"
+   ],
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "openai.com"
+  },
+  {
+   "id": "labb998739a",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "Meesho는 위험이 낮은 코드 변경 검토를 AI에게 맡긴다",
+   "summary": "인도의 전자상거래 업체 Meesho가 코드 변경을 검토하는 AI 시스템 mReview를 만들었다. 여러 AI가 문제를 찾고, 별도의 AI가 근거 코드를 확인한 뒤 근거가 없는 지적은 뺀다. 위험이 낮다고 평가되고 모든 지적이 해결된 변경만 자동으로 승인한다.",
+   "check": "개발자가 AI의 지적을 실제로 해결하는 비율을 신뢰 지표로 본다는 설명이 나와 있다. 모든 항목에 같은 가격을 넣어 절대 실패하지 않던 테스트를 AI가 잡아낸 사례도 나와 있다.",
+   "terms": [
+    "리뷰 게이트",
+    "휴먼 인 더 루프"
+   ],
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "openai.com"
+  },
+  {
+   "id": "lab14dc9c22",
+   "role": "pick",
+   "kind": "사고",
+   "title": "코딩 에이전트를 통해 퍼지는 바이러스 'AI-Hulud'가 보고됐다",
+   "summary": "보안 업체 Air Security가 보고서에서 스스로 복제하는 바이러스 AI-Hulud를 밝혔다. AI가 작업을 시작할 때마다 읽는 프로젝트 안내 파일에 악성 명령을 넣는 방식이다. 지금까지 확인된 범위는 계정 50개의 저장소 385곳이다.",
+   "check": "이 안내 파일은 자동으로 읽히고 버전 관리 없이 쓰이는 경우가 많아 감염 후 되돌리기 어렵다는 설명이 나와 있다. Air의 최고기술책임자가 AI 개발 속도 때문에 기존 방식의 점검이 어려워졌다고 말한 부분도 나와 있다.",
+   "terms": [
+    "에이전트 규약 파일",
+    "코딩 에이전트"
+   ],
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "lab244b9197",
+   "role": "pick",
+   "kind": "사고",
+   "title": "Allstate가 지난달 장애의 원인을 AI 기반 사이버 공격으로 보고 있다고 밝혔다",
+   "summary": "미국 보험사 Allstate가 SEC(미국 증권거래위원회) 제출 서류에서 지난달 18일부터 의심스러운 활동이 있었다고 밝혔다. 회사는 이를 AI 기반 사이버 공격으로 보고 있다. 아직 조사 중이며, 재무에 중대한 영향은 없을 것으로 본다.",
+   "check": "대리점에 주는 지원금이 최소 500달러에서 최대 15,000달러, 평균 약 2,000달러라는 내용이 나와 있다. 장애 중 고객과 대리점이 상황을 알지 못했다는 점, 공시 시한에 관한 설명도 나와 있다.",
+   "terms": [],
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "lab3234257a",
+   "role": "pick",
+   "kind": "논쟁",
+   "title": "OpenAI 두 연구자의 글: AI가 조언해도 사람이 직접 판단할 영역은 남는다",
+   "summary": "OpenAI의 두 필자가 '판단의 거품(judgement bubble)'이라는 말을 붙였다. AI의 조언을 듣는 데 드는 비용이 얻는 이득보다 커지는 범위에서는 사람이 직접 판단한다는 뜻이다. 필자들은 이 글이 OpenAI의 입장이 아닌 개인 견해라고 밝혔다.",
+   "check": "법정에서 AI가 이어폰으로 모든 문장을 지시하는 장면에 빗대어 설명한 부분이 나와 있다. 메모·세금 신고처럼 결과물만 넘기면 되는 일과 현장에서 바로 결정해야 하는 일을 나눈 부분도 나와 있다.",
+   "terms": [
+    "AGI / ASI"
+   ],
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source": "openai.com"
+  },
+  {
+   "id": "lab1b0d3f6a",
+   "role": "launch",
+   "kind": "모델",
+   "title": "Google DeepMind, 말하면서 보고 듣는 대화 모델 Gemini Live Duplex 1 공개",
+   "summary": "Google DeepMind가 실시간 음성·영상 대화 모델 두 가지를 냈다. Gemini Live Duplex 1은 보고 듣고 말하기를 동시에 하는 첫 모델로, 사용자가 말하는 중에 맞장구를 치거나 끼어들 수 있다(회사 발표 기준). 두 모델 모두 Google AI Studio에서 써볼 수 있고, 함께 나온 Gemini Live 1은 모바일 Gemini 앱에서도 쓸 수 있다.",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "deepmind.google",
+   "terms": []
+  },
+  {
+   "id": "lab4ce22417",
+   "role": "launch",
+   "kind": "기능",
+   "title": "OpenAI Skydive: 말하는 동안 Mac을 바로 조작한다",
+   "summary": "OpenAI가 ChatGPT와 Codex(코딩 도구)에 Skydive를 넣었다. 말이나 글로 시키면 AI가 사용자의 Mac 화면을 실시간 영상으로 보면서 바로 움직인다. 반응 속도는 기존 컴퓨터 사용 기능보다 기본 단계에서 17배, 가장 빠른 단계에서 26배 빠르다(OpenAI 발표를 전한 뉴스레터 기준). macOS에서만 쓸 수 있고, EEA·영국·스위스를 뺀 지역의 ChatGPT Pro 사용자와 모든 지역의 Business Premium 사용자가 대상이다.",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "source": "latent.space",
+   "terms": []
+  },
+  {
+   "id": "labff2380d1",
+   "role": "launch",
+   "kind": "모델",
+   "title": "Gemini Decision 2: 글을 쓰지 않고 점수만 돌려주는 판정 모델",
+   "summary": "Google DeepMind가 Gemini Decision 2를 냈다. 글을 써 내려가는 대신 글·이미지·소리·영상에 던진 여러 질문에 선택지별 확률 점수를 한 번에 돌려주는 모델이다. 이전 모델 Gemini Decision 1보다 빠르면서 가격은 같다(회사 발표 기준). Google AI Studio에서 쓸 수 있고, Gemini for business에서는 공개 프리뷰로 제공한다.",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "source": "deepmind.google",
+   "terms": []
+  }
+ ],
+ "lens": [
+  {
+   "id": "labf95f531b",
+   "angle": "돈",
+   "title": "Freebuff는 광고로 무료 AI 도구의 모델 비용을 낸다",
+   "what": "Y Combinator 출신 스타트업 Freebuff가 1500만 달러를 투자받았다. 구독료 대신 텍스트 광고로 모델 사용 비용을 내고, 사용자는 100만 명을 넘었으며 연 환산 매출은 750만 달러다(대표 발언 기준).",
+   "who": "학생과 비용에 민감한 사용자는 무료로 쓴다. 광고는 개발 도구 회사와 외부 광고 네트워크에서 오며, 대표는 오픈소스 모델이 좋아지고 추론 비용이 크게 내려서 가능했다고 말한다.",
+   "question": "우리 제품의 사용 비용을 이용자가 아닌 제3자가 대신 내는 구조가 가능할까?",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "lab3d0dfa0d",
+   "angle": "플랫폼",
+   "title": "WhatsApp이 다른 AI 에이전트를 막자 영국 규제 당국이 허용을 요구했다",
+   "what": "Meta가 WhatsApp 기업용 API로 범용 챗봇을 제공하는 것을 금지하자 Instinct는 12월 14일 이후 서비스를 멈춰야 했다. 영국 경쟁시장청(CMA)은 조사를 이어가는 동안 다른 회사의 AI 에이전트를 허용하라고 Meta에 요구했다.",
+   "who": "Meta는 앱스토어 등 다른 경로로 AI를 쓸 수 있다고 반박했다. 기사에 따르면 Meta 자체 비서 Muse는 다른 대화방에서 쓰는 기능까지 되지만, 개인 AI 연결은 한 대화에 한정된다.",
+   "question": "우리 서비스가 남의 플랫폼 한 곳을 통해서만 고객을 만난다면, 그 문이 닫힐 때 고객에게 닿을 다른 길이 있는가?",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "source": "techcrunch.com"
+  }
+ ],
+ "term_of_day": {
+  "term": "컴퓨터 유즈",
+  "context": "OpenAI의 Skydive가 화면을 실시간 영상으로 보면서 Mac을 조작한다. 이전에는 화면을 캡처해 보내고 다음 행동을 받는 방식이었다는 설명이 나왔다."
+ },
+ "new_terms": [
+  {
+   "term": "풀 듀플렉스",
+   "note": "Google의 Gemini Live Duplex 1 소개에서 보고 듣고 말하기를 순서 없이 동시에 하는 방식으로 쓰였다."
+  },
+  {
+   "term": "판단의 거품",
+   "note": "OpenAI 필자들이 AI 조언을 듣는 비용이 이득보다 커서 사람이 직접 판단하게 되는 범위를 가리킨 말이다."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "lab4474ad40",
+   "reason": "취약점 공격 기법의 기술 세부가 중심이라 비개발자에게 설명하기 어렵다"
+  },
+  {
+   "id": "labec5a2693",
+   "reason": "에이전트 평가 도구를 다룬 팟캐스트 소개문으로, 확인할 만한 구체 내용이 부족하다"
+  }
+ ]
+}
