@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-18",
+ "headline": "전직 Anthropic·OpenAI 연구원들이 두 회사가 경쟁 속에서 안전 기준을 바꿨다고 선서 진술서에서 주장했다.",
+ "items": [
+  {
+   "id": "lab1b0d3f6a",
+   "role": "launch",
+   "kind": "모델",
+   "title": "Google, 듣고 말하고 보는 것을 동시에 하는 음성 모델 2종 공개",
+   "summary": "Google DeepMind가 Gemini Live 1과 Gemini Live Duplex 1을 냈다. 둘 다 실시간 음성·영상 대화용 모델이다. Live Duplex 1은 사용자가 말하는 중에도 맞장구를 치거나 끼어들 수 있다고 회사가 밝혔다. 두 모델은 Google AI Studio(개발자용 시험 도구)에서 써 볼 수 있고, Live 1은 Gemini 앱 모바일에서도 쓸 수 있다.",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "deepmind.google",
+   "terms": []
+  },
+  {
+   "id": "labc2548b03",
+   "role": "launch",
+   "kind": "기능",
+   "title": "Claude 음성 모드에 작업 지시와 받아쓰기 추가",
+   "summary": "Anthropic이 Claude의 음성 모드에 새 기능을 더했다. 말로 프레젠테이션 만들기, 문서 쓰기, 스프레드시트 고치기를 시킬 수 있고, Claude가 일하는 동안 계속 말할 수 있다. 받아쓰기는 Free, Pro, Max, Ultra 요금제에서, 작업 지시는 Pro, Max, Ultra, Team 요금제에서 쓸 수 있다.",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "source": "techcrunch.com",
+   "terms": []
+  },
+  {
+   "id": "lab76c0668f",
+   "role": "launch",
+   "kind": "모델",
+   "title": "Mistral, 오픈 웨이트 모델 Nano와 Flash 5 공개",
+   "summary": "프랑스 스타트업 Mistral이 Mistral Nano와 Mistral Flash 5를 냈다. 둘 다 오픈 웨이트(모델의 학습 결과물을 공개해 내려받아 쓸 수 있는 방식)다. Mistral의 과학 부사장 Pierre Stock은 Flash 5가 DeepSeek의 최신 모델과 비슷한 수준이라고 말했다. Nano는 그래픽 처리 장치(GPU) 한 장에서 돌릴 수 있다고 했다.",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "source": "techcrunch.com",
+   "terms": []
+  },
+  {
+   "id": "lab5d5f694a",
+   "role": "pick",
+   "kind": "논쟁",
+   "title": "전직 연구원들, 선서 진술서로 OpenAI·Anthropic의 안전 결정 과정 주장",
+   "summary": "전직 Anthropic·OpenAI 연구원들의 선서 진술서가 공개됐다. 주 법무장관 4명이 AI 회사들을 상대로 낸 소송에 수요일 제출된 자료다. OpenAI는 논평 요청에 답하지 않았고, Anthropic은 소송에 반대한다는 이전 입장을 안내했다.",
+   "check": "전 Anthropic 연구원 Sharma가 Opus 4 출시 8일 전에 안전 정책이 바뀌었다고 한 부분이 나와 있다. OpenAI에서 출시 팀이 스스로 안전 검토 문서를 승인했다는 전 직원 Wang의 진술도 있다. 모두 진술한 사람의 주장이라고 기사가 밝힌다.",
+   "terms": [
+    "시스템 카드 / 모델 카드"
+   ],
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "lab486cd75f",
+   "role": "pick",
+   "kind": "제품",
+   "title": "Google, 보안 전용 모델 Gemini Titanium을 승인된 파트너에게 공개",
+   "summary": "Google DeepMind가 보안 전용 모델 Gemini Titanium을 소개했다. 취약점을 찾고 고치는 일에 쓰는 모델이다. 승인된 파트너에게만 새 등급 Fairwind Beacon을 통해 제공한다. Chrome 보안팀 시험에서 알려지지 않았던 취약점 140개를 찾았다고 회사가 밝혔다.",
+   "check": "Chrome, Wiz, Mandiant, Google 보안 운영팀이 각자 어떻게 시험했는지 나와 있다. 위험한 기능을 심사를 거친 곳에만 여는 방식도 설명돼 있다.",
+   "terms": [
+    "레드팀"
+   ],
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "deepmind.google"
+  },
+  {
+   "id": "lab4c652b41",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "Brex, 보안 검토를 빠르게 하려고 OpenAI Daybreak 시험",
+   "summary": "기업 결제·지출 관리 서비스 Brex가 OpenAI의 보안 도구 모음 Daybreak를 시험했다. 보안 총괄 Eileen Filmus는 결과의 정확성에 놀랐다고 말했다. 오경보가 줄어 경력 엔지니어가 복잡한 조사에 시간을 더 쓸 수 있었다고 했다.",
+   "check": "시험을 어떻게 설계했는지 나와 있다. 코드 보관소 한 곳의 알려진 문제에서 시작해, 엔지니어가 AI의 결과를 보고 고칠지 정하고 고친 뒤 확인하는 순서다. 'AI가 제안하고 사람이 결정한다'는 역할 나눔도 담겨 있다.",
+   "terms": [
+    "휴먼 인 더 루프"
+   ],
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "openai.com"
+  },
+  {
+   "id": "lab2521eaca",
+   "role": "pick",
+   "kind": "연구",
+   "title": "Hugging Face, 외부 AI 평가 조직 72곳을 지도로 정리",
+   "summary": "Hugging Face가 AI를 외부에서 평가하는 조직 72곳의 목록을 만들었다. 이 중 31곳은 출시 전 접근이나 개발사 내부 접근 기록이 있었다. 전문 분야에 따라 접근 여부가 달랐다.",
+   "check": "전문 분야별 차이가 나와 있다. 안전장치·감시를 다루는 19곳은 대부분 접근 기록이 있었지만, 아동·소비자 안전이나 언어·지역 맥락 등을 다루는 16곳 중에서는 한 곳뿐이었다. 목록을 분야·지역별로 찾아볼 수 있다는 설명도 있다.",
+   "terms": [
+    "외부 검증"
+   ],
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "huggingface.co"
+  },
+  {
+   "id": "lab5537250a",
+   "role": "pick",
+   "kind": "논쟁",
+   "title": "챗봇의 정신 건강 영향을 시험하려 해도 접근을 못 얻는다는 평가자들",
+   "summary": "비영리 연구소 Transluce가 보고서를 냈다. 외부 평가자들이 챗봇이 정신 건강 위기를 악화시키는지 시험하려 해도 필요한 접근을 얻지 못한다는 내용이다. 평가자들은 소비자가 쓰는 화면과 같은 곳을 자동으로 시험할 수 있길 원한다.",
+   "check": "접근이 막힐 때 평가자가 택할 수 있는 길과 한계가 설명돼 있다. 규칙을 어기거나, 개별로만 시험하면 표본이 충분히 크거나 다양하지 않다는 것이다. Transluce의 거버넌스 책임자 Conrad Stosz의 발언도 실려 있다.",
+   "terms": [
+    "외부 검증"
+   ],
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "source": "techcrunch.com"
+  }
+ ],
+ "lens": [
+  {
+   "id": "lab1602d01a",
+   "angle": "플랫폼",
+   "title": "자기 모델과 경쟁사 모델을 한 화면에서 파는 AI 영상 회사",
+   "what": "AI 영상 도구를 만드는 Higgsfield는 35개가 넘는 외부 AI 모델을 자사 기술과 함께 제공한다. 공동창업자 CTO는 이 회사가 1년 만에 매출 0에서 연간 환산 3억 3천 3백만 달러에 이르렀다는 CEO의 글을 전했다.",
+   "who": "Google의 Veo와 Kuaishou의 Kling 같은 영상 모델 회사는 Higgsfield의 경쟁사이면서 공급처이기도 하다고 기사는 전한다. CEO는 Higgsfield가 모델만으로 경쟁하기보다 창작자가 제작 전 과정을 관리하는 플랫폼이 되길 원한다고 했다.",
+   "question": "우리 제품이 기대는 외부 기술을 만드는 회사가 경쟁사이기도 하다면, 우리가 직접 쥐고 있는 부분은 무엇인가?",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "labfbd471c9",
+   "angle": "돈",
+   "title": "기기를 판 뒤 소프트웨어로 고객을 붙잡으려는 Pocket",
+   "what": "메모용 AI 기기를 만드는 Pocket이 60만 대 넘게 팔았다고 밝혔다. 연간 환산 매출은 2억 달러이고 소프트웨어 비중은 30~40%라고 했다.",
+   "who": "Pocket의 CEO는 고객이 메모를 ChatGPT나 Claude로 가져가 쓰면 싸움에서 진 것이라고 말했다. 매출 상당 부분은 아직 개인 사용자에게서 나온다.",
+   "question": "우리 제품에서 고객의 데이터가 쌓이고 쓰이는 곳은 우리 안인가, 다른 도구인가?",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "source": "techcrunch.com"
+  }
+ ],
+ "term_of_day": {
+  "term": "외부 검증",
+  "context": "Hugging Face가 외부 평가 조직 72곳을 정리하고 Transluce가 평가자의 접근 문제를 지적하면서, 개발사 밖에서 AI를 검증하는 일이 오늘 소식에 함께 나왔다."
+ },
+ "new_terms": [
+  {
+   "term": "풀 듀플렉스",
+   "note": "Google의 Gemini Live Duplex 1 소개에서 쓰였다. 상대가 말하는 동안에도 듣고 말할 수 있는 대화 방식을 가리킨다."
+  },
+  {
+   "term": "임베디드 평가",
+   "note": "Hugging Face 글에서 쓰였다. 외부 평가자가 개발사의 내부 시스템·문서·담당자에 접근해 하는 평가를 가리킨다."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "lab003613e8",
+   "reason": "눈여겨볼 일을 6개로 맞추려 뺐고, 코드 실행 환경 연결이라 비개발자에게는 기술적이다."
+  },
+  {
+   "id": "labe7c35f16",
+   "reason": "본문이 대담 목차 위주여서 비개발자에게 전할 확인 가능한 내용이 부족하다."
+  }
+ ]
+}
