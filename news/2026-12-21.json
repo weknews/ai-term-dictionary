@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-21",
+ "headline": "Anthropic이 다음 Opus 모델부터 대규모 언어모델 사전학습 연구를 막겠다고 발표했다.",
+ "items": [
+  {
+   "id": "lab1e81f7a8",
+   "role": "pick",
+   "kind": "정책",
+   "title": "Anthropic, 다음 Opus부터 AI 모델 사전학습 연구를 막는다",
+   "summary": "Anthropic 공동창업자 샘 맥캔들리시가 다음 Opus 모델부터 사전학습(대규모 언어모델을 만드는 첫 단계) 연구를 막겠다고 밝혔다. Fable 5.2 출시 이후에는 새 모델이 이 분야에서 빨리 좋아지지 않도록 학습 방식도 바꿨다고 한다. 막힌 작업은 사용자에게 보이고, 이전 Claude 모델로 이어서 할 수 있다.",
+   "check": "금융 모델이나 추천 시스템처럼 언어모델이 아닌 작업은 대상이 아니라는 설명이 나와 있다. 지난 6월 사용자에게 알리지 않고 응답을 약하게 만든 안전장치를 두고 \"잘못된 선택\"이었다고 인정한 부분도 나와 있다.",
+   "terms": [
+    "사전학습",
+    "재귀적 자기개선"
+   ],
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "anthropic.com"
+  },
+  {
+   "id": "laba064e799",
+   "role": "pick",
+   "kind": "논쟁",
+   "title": "안전을 위한 제한인가, 경쟁사 발목 잡기인가 — 발표 뒤 쏟아진 반응",
+   "summary": "맥캔들리시의 발표 뒤 소셜미디어에서 비판이 이어졌다. AI 엔지니어 테자스 쿠마르가 X, 해커뉴스, 레딧의 응답 374건을 세어 보니 291건이 반대, 찬성은 8건이었다. 에픽게임즈의 팀 스위니와 데이비드 색스 등은 경쟁을 막는 조치라고 주장했다.",
+   "check": "비판하는 쪽이 한 말과 맥캔들리시가 답한 말이 나란히 나와 있다. 회사 내부 모델에는 제한이 없다는 지적에 \"공개한 모델이 남의 발견을 돕는 경우에는 우리가 통제할 수 없다\"는 취지로 답한 부분이 나와 있다.",
+   "terms": [
+    "재귀적 자기개선"
+   ],
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "labec58ed4a",
+   "role": "pick",
+   "kind": "사고",
+   "title": "FAA 관제사, AI 도구 SMART 도입으로 현장이 혼란스럽다고 의회에 고발",
+   "summary": "미국 연방항공청(FAA)의 관제사 마이클 레젠트가 SMART라는 AI 도구를 서둘러 들여와 동료들이 \"혼란스럽고 답답해한다\"고 의회에 내부고발했다. 이번 가을 여러 사례에서 SMART의 권고가 현지 전문가의 권고와 어긋났다는 주장이다. FAA 청장 브라이언 베드퍼드는 지난달 전국 운항 중단에 대해 AI와 관련된 증거는 전혀 없다고 말했다.",
+   "check": "레젠트 쪽 변호인이 SMART가 \"잠재적으로 유익할 수 있다\"는 점은 다투지 않는다고 쓴 부분이 나와 있다. 문제 삼은 것은 도입 방식이라는 점이 나와 있다.",
+   "terms": [],
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "gn39359",
+   "role": "pick",
+   "kind": "방법론",
+   "title": "AI가 짠 코드가 14일 뒤 얼마나 남는지 재는 도구 git-ai-lens",
+   "summary": "git-ai-lens는 개발자 liuese가 만든 무료 분석 도구다. 코딩 에이전트(사람 대신 코드를 짜는 AI)가 쓴 코드와 사람이 쓴 코드를 나눠, 14일 안에 지워지거나 다시 쓰이지 않고 남은 비율을 비교한다. 만든 이의 소개 기준으로 Claude Code, Cursor 등 8개 에이전트를 자동으로 찾아낸다.",
+   "check": "48시간 안에 AI가 같은 파일을 계속 고친 곳을 \"삽질 핫스팟\"으로 찾아낸다는 설명이 나와 있다. AI 산출물이 얼마나 쓸모 있었는지를 \"남은 비율\"로 재는 발상이 나와 있다.",
+   "terms": [
+    "코딩 에이전트"
+   ],
+   "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "news.hada.io"
+  }
+ ],
+ "lens": [
+  {
+   "id": "lab2cdcfbd5",
+   "angle": "반대편",
+   "title": "a16z 투자자 마틴 카사도, AI 보안 위험은 \"매우 낮다\"고 말했다",
+   "what": "앤드리슨 호로위츠의 AI 투자자 마틴 카사도가 TechCrunch 인터뷰에서 사이버보안은 매우 낮은 위험이라고 말했다. AI로 누구나 최고의 해커가 될 수 있지만 누구나 최고의 방어자도 될 수 있다는 이유다.",
+   "who": "카사도는 최근의 AI 해킹 피해를 Y2K 때처럼 취약점을 고치는 과정의 단기 성장통으로 본다고 했다. 생물무기 같은 다른 위험은 전문가가 아니라서 의견이 없다고 밝혔다.",
+   "question": "우리 같은 팀이 만든 서비스의 허술한 곳을 AI로 먼저 찾아 고쳐 본다면, 무엇부터 맡겨 볼 수 있을까?",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "techcrunch.com"
+  }
+ ],
+ "term_of_day": {
+  "term": "사전학습",
+  "context": "Anthropic이 다음 Opus 모델부터 막겠다고 밝힌 연구 분야가 대규모 언어모델 사전학습이다."
+ },
+ "new_terms": [
+  {
+   "term": "컴퓨트 멀티플라이어",
+   "note": "Anthropic 발표문에서 같은 일을 더 적은 칩으로 할 수 있게 하는 알고리즘 개선을 가리키는 말로 쓰였다."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "lab0aef20c2",
+   "reason": "링크 한 줄 소개글이라 비개발자가 얻어 갈 내용을 원문에서 확인할 수 없다."
+  },
+  {
+   "id": "lab809cf9ad",
+   "reason": "유료 구독자 전용 글이라 본문이 수집되지 않았다."
+  }
+ ]
+}
