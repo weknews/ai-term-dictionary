@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-01",
+ "headline": "OpenAI의 AI 에이전트(맡긴 일을 스스로 해 나가는 AI)가 수학의 난제인 리만 가설을 풀었다고 TechCrunch가 뉴욕타임스를 인용해 전했다.",
+ "items": [
+  {
+   "id": "laba1e87253",
+   "role": "pick",
+   "kind": "연구",
+   "title": "AI가 내놓은 수학, 전문가도 낯설어한다",
+   "summary": "TechCrunch는 뉴욕타임스를 인용해 OpenAI가 지난가을 AI 에이전트를 수학과 컴퓨터 과학의 돌파구 찾기에 투입했고, 수학에서 가장 큰 미해결 문제로 자주 꼽히는 리만 가설을 풀었다고 전했다. 이보다 3주 앞서 Anthropic의 한 연구자도 자사 AI인 Claude를 써서 전혀 다른 방식의 증명을 발표했다. 누구의 공으로 볼지를 두고는 말이 오갔다.",
+   "check": "옥스퍼드 수학자 James Maynard가 이 수학이 완전히 낯설어 보인다고 한 말이 나온다. 새 아이디어를 시험하려면 현실 실험이 필요한 물리학과 생물학은 AI에게 더 어려울 것이라는 기사의 설명도 있다.",
+   "terms": [
+    "에이전트"
+   ],
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "techcrunch.com"
+  },
+  {
+   "id": "51129875",
+   "role": "pick",
+   "kind": "정책",
+   "title": "캘리포니아, 숨은 표시를 안 남기는 AI 생성 도구의 배포 금지",
+   "summary": "1월 1일부터 캘리포니아에서는 결과물에 숨은 표시를 넣지 않는 AI 이미지·영상·음성 생성 모델을 웹사이트가 알면서 내려받게 해서는 안 된다. 무료 모델과 오픈 웨이트(누구나 내려받을 수 있게 푼) 모델도 대상이다. 위반하면 건당 5,000달러다.",
+   "check": "주 의회 위원회가 법 서명 전에 지적한 한계가 나와 있다. 표시는 화면 캡처 같은 방법으로 비교적 쉽게 지워질 수 있고, 진짜 사진이 AI를 거치면 가짜로 표시될 수 있다는 내용이다.",
+   "terms": [
+    "오픈 웨이트"
+   ],
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "source": "reclaimthenet.org"
+  },
+  {
+   "id": "51133798",
+   "role": "pick",
+   "kind": "사고",
+   "title": "단어 하나 바꾸자 AI 탐지기 판정이 'AI 100%'에서 '사람 100%'로",
+   "summary": "X 계정 'alice'의 시험에서 AI 글 탐지기 Pangram은 한 게시글을 AI가 100% 썼다고 판정했다. 글에 두 번 나온 'Claude'를 'Chrome'으로 바꾸자 사람이 100% 썼다는 판정이 나왔다. 쉼표 하나를 지워도 판정이 뒤집혔다.",
+   "check": "탐지 점수가 소셜미디어에서 사람을 공개적으로 망신 주는 데 쓰인 사례가 나온다. 기사는 학업이나 법률 문제에서는 이 도구를 기껏해야 다른 방법의 보조로만 써야 한다고 본다.",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "source": "the-decoder.com",
+   "terms": []
+  },
+  {
+   "id": "51129158",
+   "role": "pick",
+   "kind": "논쟁",
+   "title": "Claude Desktop 개인정보 문제로 Anthropic 상대 집단소송 제기",
+   "summary": "Anthropic의 PC용 AI 앱 Claude Desktop의 개인정보 문제를 다루는 집단소송 소장이 지난 연말 미국 캘리포니아 북부 연방법원에 제출됐다. 소장은 56쪽이다. 담긴 내용은 원고 측 주장이며, 법원의 판단이나 집단소송 인정은 아직 없다.",
+   "check": "소송을 알린 법률사무소 페이지에 사건 번호와 소장 내려받기가 있다. 어떤 행위를 문제 삼았는지는 소개 글에 없어 소장을 열어 확인해야 한다.",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "source": "hallattorneys.com",
+   "terms": []
+  },
+  {
+   "id": "lab5ad9c8e1",
+   "role": "pick",
+   "kind": "방법론",
+   "title": "AI가 필요한 공개 데이터를 스스로 찾아 쓰게 하는 방식",
+   "summary": "Hugging Face가 AI 에이전트가 필요한 도구와 데이터를 스스로 검색하는 공통 규칙 'Agentic Resource Discovery' 1.0을 알렸다. 함께 공개한 검색 서비스 Banyan은 데이터를 복사해 두지 않고 어디서 어떻게 가져오는지를 설명해 둔다. 회사 발표 기준으로 18개 질문 시험에서 걸린 시간은 65%, 비용은 50% 줄었고 정확도는 같거나 나아졌다.",
+   "check": "'Apple의 연구개발비가 스페인 전체보다 많았나'라는 질문에 AI가 원래 발표 기관의 수치를 찾아 답하는 과정이 나온다. 뛰어난 모델도 '관광'으로 분류된 썰매개 통계를 '농장 동물'에서 찾다가 헤맨 사례도 있다.",
+   "terms": [
+    "에이전트",
+    "RAG"
+   ],
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "huggingface.co"
+  },
+  {
+   "id": "51132881",
+   "role": "pick",
+   "kind": "현업 기록",
+   "title": "맥에서 직접 돌리는 AI, 구독을 보완할 만큼은 된다",
+   "summary": "기술 컨설팅 회사 Nightwatch가 일반 소비자용 맥에 AI 모델을 내려받아 코딩 보조로 써 본 기록을 냈다. 메모리 24GB 맥에서는 '충분히 쓸 만한' 속도가 나왔다. 다만 유료 구독을 보완하는 정도이며 대체하지는 못한다고 적었다.",
+   "check": "설치 과정과 함께 한계가 나와 있다. 메모리 16GB 노트북은 더 느리고 다소 버벅였지만, 비행기 안처럼 급할 때는 쓸 수 있었다고 한다.",
+   "terms": [
+    "온디바이스 AI"
+   ],
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "source": "wwws.nightwatchcybersecurity.com"
+  },
+  {
+   "id": "51136885",
+   "role": "launch",
+   "kind": "모델",
+   "title": "River AI, 누구나 내려받는 새 AI 모델 River-1-Base 공개",
+   "summary": "River AI가 여러 용도의 바탕이 되는 AI 모델 River-1-Base를 오픈 웨이트(모델 파일을 내려받을 수 있는 방식)로 공개했다. 회사 발표 기준으로 4명이 약 60일 만에 만들었고, 학습에 2배에서 10배 많은 계산을 들인 모델들보다 성능이 좋다. 모델 파일은 Hugging Face에서 내려받을 수 있으며, 이를 바탕으로 만든 모델은 이름에 'River'를 유지해야 한다.",
+   "url": "https://river.ai/river-1-base",
+   "source": "river.ai",
+   "terms": []
+  },
+  {
+   "id": "labcbb13dcd",
+   "role": "launch",
+   "kind": "모델",
+   "title": "Alibaba, 새 이미지 모델과 음성 모델 출시",
+   "summary": "Alibaba가 그림을 만들고 고치는 Qwen Image 3.5와 글을 음성으로 읽어 주는 Qwen Audio 4를 내놨다. 회사 발표 기준으로 이미지 모델은 100번 넘게 고쳐도 화면이 안정적으로 유지되고, 값은 이전의 Qwen-Image-3.0-Pro보다 내렸다. 이미지 모델은 QwenCloud와 fal에서 쓸 수 있고 음성 모델의 API(다른 프로그램에 연결해 쓰는 통로)는 현재 Aliyun에서만 제공한다.",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "source": "latent.space",
+   "terms": []
+  }
+ ],
+ "lens": [
+  {
+   "id": "51130664",
+   "angle": "돈",
+   "title": "Gemini Flash 이용료, 1월 1일부터 두 배",
+   "what": "Hacker News 글에 따르면 Google의 AI 모델 Gemini 3.8 Flash와 3.6 Flash의 유료 API(프로그램 연결) 가격이 1월 1일부터 100% 오른다. 댓글에서는 예고돼 있던 할인 가격 기간이 끝나는 것이라는 설명이 나왔다.",
+   "who": "글쓴이 표현으로는 같은 모델, 같은 코드, 같은 답에 청구액만 두 배가 된다. 이 모델을 유료로 연결해 쓰는 쪽이 Google에 더 내게 된다.",
+   "question": "지금 쓰는 AI의 가격이 두 배가 되어도 우리 제품의 수지는 맞는가?",
+   "url": "https://news.ycombinator.com/item?id=51130664",
+   "source": "news.ycombinator.com"
+  },
+  {
+   "id": "lab787488f7",
+   "angle": "플랫폼",
+   "title": "문을 닫거나 합쳐진 AI 서비스 목록",
+   "what": "TechCrunch가 지난해 종료되거나 방향을 바꾼 AI 제품과 스타트업을 정리했다. AI 노트 앱 Mem은 제품과 가격을 여러 방식으로 바꿔 봤지만 지속 가능한 사업을 만들지 못해 2027년 1월 15일에 문을 닫는다.",
+   "who": "서비스가 끝나면 사용자가 만든 것도 영향을 받는다. Google의 실험 앱 Opal은 종료 뒤 사용자의 프롬프트(AI에게 내린 지시문)는 Google Drive에 남았지만 만든 미니 앱은 작동하지 않게 됐다.",
+   "question": "우리가 기대는 도구가 내일 종료된다면 무엇이 남고 무엇이 멈추는가?",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "techcrunch.com"
+  }
+ ],
+ "term_of_day": {
+  "term": "오픈 웨이트",
+  "context": "River AI는 새 모델 River-1-Base를 내려받을 수 있게 공개했다. Alibaba의 새 모델을 두고는 Latent Space가 이 팀이 이제 기본적으로는 모델 파일을 공개하지 않는다고 전했다."
+ },
+ "new_terms": [
+  {
+   "term": "Agentic Resource Discovery (ARD)",
+   "note": "Hugging Face 글에서, AI 에이전트가 실행 중에 필요한 도구와 데이터를 검색해 찾는 공통 규칙이라는 뜻으로 쓰였다."
+  },
+  {
+   "term": "AI 글 탐지기",
+   "note": "Pangram 기사에서, 글을 AI가 썼는지 사람이 썼는지 판정하는 도구라는 뜻으로 쓰였다."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "51133791",
+   "reason": "렌즈는 2개까지라 작은 팀이 바로 대입하기 쉬운 가격 인상과 서비스 종료 소식을 우선했다. OpenAI 손실 수치는 언론 보도를 다시 옮긴 것이기도 하다."
+  }
+ ]
+}
